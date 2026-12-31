@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dam Town · Hafiz Idris</title>
+<meta name="description" content="Dam Town is a mixed reality tabletop survival game for Meta Quest 3, built in Unity by Hafiz Idris under IMMERSA STUDIO. Keep a tiny town above water on your real table.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hafizidris.com/dam-town/">
+<meta property="og:site_name" content="Hafiz Idris">
+<meta property="og:title" content="Dam Town · Mixed reality tabletop survival game">
+<meta property="og:description" content="A mixed reality survival game for Meta Quest 3, built in Unity. You are the Mayor of a small town below a very large dam, and the whole town fits on your real table.">
+<meta property="og:image" content="https://hafizidris.com/media/dam-town-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hafizidris.com/media/dam-town-og.jpg">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="180x180" href="../favicon.png">
+<link rel="apple-touch-icon" href="../favicon.png">
+<style>
+@font-face{font-family:"Mona Sans";src:url(../fonts/mona-sans.woff2) format("woff2-variations"),url(../fonts/mona-sans.woff2) format("woff2");font-weight:200 900;font-stretch:75% 125%;font-display:swap}
+:root{--bg:#0c0a08;--surface:#181512;--ink:#fff;--muted:#8f8a84;--line:rgba(255,255,255,.12);--accent:#c9a45a;--accent-text:#d8b56d;--accent-ink:#0c0a08;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Mona Sans","Helvetica Neue",Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.back{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
+.back:hover{color:var(--ink)}
+.studio{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero{padding:36px 0 28px}
+.eyebrow{display:inline-flex;gap:10px;flex-wrap:wrap;margin:0 0 18px;padding:0;list-style:none}
+.eyebrow li{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:13px;color:var(--accent-text)}
+h1{font-size:clamp(48px,9vw,104px);line-height:.95;letter-spacing:-.03em;font-weight:620;font-stretch:105%;margin:0 0 18px}
+.lead{font-size:clamp(19px,2.3vw,24px);color:#e9e5df;max-width:640px;margin:0}
+figure{margin:0}
+.video{position:relative;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line);aspect-ratio:16/9}
+.video video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+section{padding:44px 0 8px}
+h2{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.02em;font-weight:600;margin:0 0 16px}
+.cols{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:start}
+.cols p{margin:0 0 14px;color:#e9e5df}
+.days{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.days li{display:grid;grid-template-columns:88px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px;color:#dcd7d0}
+.days b{color:var(--accent-text);font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;padding:28px 0;color:var(--muted);font-size:15px}
+.meta span b{color:var(--ink);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;padding:10px 0 64px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15.5px;border:1px solid var(--line)}
+.btn-primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:hover{filter:brightness(1.08)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13.5px}
+@media (max-width:760px){.cols{grid-template-columns:1fr;gap:24px}.days li{grid-template-columns:74px 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="back" href="../">&larr; Hafiz Idris</a>
+<span class="studio">IMMERSA STUDIO</span>
+</header>
+
+<div class="hero">
+<ul class="eyebrow"><li>Mixed reality</li><li>Meta Quest 3</li><li>Built in Unity</li></ul>
+<h1>Dam Town</h1>
+<p class="lead">A mixed reality survival game on your real table. You are the Mayor of a small town that sits right below a very large dam. Keep everyone dry for as long as you can.</p>
+</div>
+
+<figure>
+<div class="video"><video src="../media/dam-town-trailer.mp4" poster="../media/dam-town-poster.jpg" controls playsinline preload="metadata"></video></div>
+<figcaption>Trailer · 53 seconds</figcaption>
+</figure>
+
+<section>
+<div class="cols">
+<div>
+<h2>How it plays</h2>
+<p>Place the town on any real table, resize it, and start the day. A Mayor's Handbook with animated pages teaches each tool and each danger before you play.</p>
+<p>Every fix costs something. Repairing the dam takes logs, logs mean cutting trees, and losing trees risks the hills. None of these problems is hard on its own. The challenge is that they all happen at once, while the water keeps rising.</p>
+</div>
+<ul class="days">
+<li><b>Day 1</b><span>The dam is already weakening. Saw down a tree and carry the log to the dam with the tongs.</span></li>
+<li><b>Day 2</b><span>Collect coins from the houses and spend them on seeds to replant the hills. The rain arrives.</span></li>
+<li><b>Day 3</b><span>Rubbish starts blocking the drains. Sweep it up with the broom for extra coins.</span></li>
+<li><b>Day 4</b><span>Storms bring lightning that knocks out the traffic lights. Fix them with the hammer.</span></li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Gameplay walkthrough</h2>
+<figure>
+<div class="video"><video src="../media/dam-town.mp4" poster="../media/dam-town-walkthrough.jpg" controls playsinline preload="none"></video></div>
+<figcaption>Full run, recorded on Meta Quest 3 · 1 minute 51 seconds</figcaption>
+</figure>
+</section>
+
+<div class="meta">
+<span>Created by <b>Mohammad Hafiz Bin Idris</b></span>
+<span>Studio <b>IMMERSA STUDIO</b></span>
+<span>Platform <b>Meta Quest 3</b></span>
+<span>Engine <b>Unity</b></span>
+<span>Made <b>December 2026</b></span>
+</div>
+
+<div class="cta">
+<a class="btn btn-primary" href="../">See all my projects</a>
+<a class="btn" href="mailto:hafiz@hafizidris.com">hafiz@hafizidris.com</a>
+</div>
+
+<footer>© 2026 Mohammad Hafiz Bin Idris · IMMERSA STUDIO</footer>
+</div>
+</body>
+</html>
